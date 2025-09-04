@@ -1,0 +1,25 @@
+{
+  "name": "react-native-custom-time-picker",
+  "version": "1.0.1",
+  "description": "A simple custom time picker component for React Native. That is compatible with expo go",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "react-native",
+    "timepicker",
+    "custom-time-picker",
+    "datepicker"
+  ],
+  "author": "Henry Tweneboah",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=17.0.0",
+    "react-native": ">=0.65.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/amgenious/custom-react-native-time-picker.git"
+  }
+}
