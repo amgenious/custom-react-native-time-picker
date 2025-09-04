@@ -14,7 +14,6 @@ npm install react-native-custom-time-picker
 ---
 
 ## 📦 Usage
-```sh
 import React, { useState } from "react";
 import { View, Text } from "react-native";
 import CustomTimePicker from "react-native-custom-time-picker";
@@ -36,7 +35,6 @@ export default function App() {
 ---
 
 ## ⚙️ Props
-```sh
 | Prop             | Type                     | Default     | Description                                                                                                  |
 | ---------------- | ------------------------ | ----------- | ------------------------------------------------------------------------------------------------------------ |
 | `onTimeSelected` | `(time: string) => void` | `undefined` | Callback fired when the user presses **Confirm**. Returns the selected time as a string in `"HH:mm"` format. |
