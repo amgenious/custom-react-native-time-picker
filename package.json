@@ -1,6 +1,6 @@
 {
   "name": "react-native-custom-time-picker",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "A simple custom time picker component for React Native. That is compatible with expo go",
   "main": "index.js",
   "scripts": {
